@@ -8,6 +8,11 @@ It contains no program code, no firmware, no files from the machine and no disk 
 
 ![Main screen](screens/02-main.png)
 
+**It is real, and it works.** The pictures here were taken on a simulated machine and in a
+virtual PC, because that is the easy place to take pictures. The real thing exists: the system
+boots on the actual measuring machine, drives its original cards, shows the live camera picture
+and measures real parts.
+
 ## Why
 
 The machine is mechanically sound and in daily use, but its PC runs Windows XP and its measuring
@@ -96,7 +101,8 @@ password), and a view of the scales' signals to see whether a scale is dirty or 
 ## About the pictures
 
 All pictures except the start-up screen are drawn by the program on a simulated machine, with
-made-up data. The start-up picture is a grab of the real system booting in a virtual PC.
+made-up data. The start-up picture is a grab of the real system booting in a virtual PC. They
+show the same program that runs on the real machine; only the machine behind it is simulated.
 
 ## Not affiliated
 
